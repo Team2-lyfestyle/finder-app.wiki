@@ -1,4 +1,3 @@
 # Software Engineering
 # Finder App
-**Features**
-* 
+**Finder App Features**
