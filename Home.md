@@ -5,11 +5,8 @@ The general purpose of this mobile application is to be suggested people with si
 **Finder App Features**
 
 ID: FR1
-
 TITLE: Download mobile application 
-
 DESC: A user should be able to download the mobile application through an app store and be free to download.
-
 DEP: None
 
 ID: FR2 
