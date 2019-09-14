@@ -3,6 +3,7 @@
 The general purpose of this mobile application is to be suggested people with similar interests to connect with to potentially become friends. This app will be exclusive to Fresno State students.
 
 **Finder App Features**
+
 ID: FR1
 TITLE: Download mobile application 
 DESC: A user should be able to download the mobile application through an app store and be free to download.
