@@ -1,5 +1,5 @@
 # FINDER APP
-The general purpose of this mobile application is to be suggested people with similar interests to connect with to potentially become friends. This app will be exclusive to Fresno State students.
+The general purpose of this mobile application is to connect the user to other students at Fresno State who have similar interests as them in order to potentially make friends. This app will be exclusive to Fresno State students.
 
 ## Finder App Features - Required
 **ID: FR1** <br/>
