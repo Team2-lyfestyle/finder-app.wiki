@@ -1,27 +1,25 @@
-# Software Engineering
-# Finder App
+# FINDER APP
 The general purpose of this mobile application is to be suggested people with similar interests to connect with to potentially become friends. This app will be exclusive to Fresno State students.
 
-**Finder App Features**
-
-ID: FR1 
-TITLE: Download mobile application 
-DESC: A user should be able to download the mobile application through an app store and be free to download.
+## Finder App Features - Required
+**ID: FR1** <br/>
+TITLE: Download mobile application <br/>
+DESC: A user should be able to download the mobile application through an app store and should be free to download. <br/>
 DEP: None
 
-ID: FR2 
-TITLE: Download and notify users of application updates 
-DESC: When a new/updated version or release of the software is released, the user should check for these manually. The download of the updated version should be done through the app store.
+**ID: FR2** <br/>
+TITLE: Download and notify users of application updates <br/>
+DESC: When a new/updated version or release of the software is released, the user should check for these manually. The download of the updated version should be done through the app store. <br/>
 DEP: FR1
 
-ID: FR3
-TITLE: User registration 
-DESC: Given that a user has downloaded the mobile application, then the user should be able to register through the mobile application. The user must provide their name, password and Fresno State e-mail address.
+**ID: FR3** <br/>
+TITLE: User registration <br/>
+DESC: Given that a user has downloaded the mobile application, then the user should be able to register through the mobile application. The user must provide their name, password and Fresno State e-mail address. <br/>
 DEP: FR1
 
 
-ID: FR4
-TITLE: User log-in
-DESC: Given that a user has registered, then the user should be able to log in to the mobile application. The log-in information will be stored on the phone and in the future the user should be logged in automatically. 
+**ID: FR4** <br/>
+TITLE: User log-in <br/>
+DESC: Given that a user has registered, then the user should be able to log in to the mobile application. The log-in information will be stored on the phone and in the future the user should be logged in automatically. <br/>
 DEP: FR1, FR3
 
