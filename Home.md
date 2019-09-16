@@ -28,3 +28,8 @@ TITLE: Profile setup <br/>
 DESC: Given that a user has registered, then the user will have to setup his/her profile. This includes a Picture, a description and some "tags" that the user is interested in. <br/>
 DEP: FR3
 
+**ID: FR6** <br/>
+TITLE: Finder functionality<br/>
+DESC: Given that a user has setup his/her profile, then the user will be able to use this function to find people with the same interests (this will be using the "tags"). <br/>
+DEP: FR5
+
