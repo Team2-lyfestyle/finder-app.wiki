@@ -33,6 +33,7 @@ TITLE: Finder functionality<br/>
 DESC: Given that a user has setup his/her profile, then the user will be able to use this function to find people with the same interests (this will be using the "tags"). <br/>
 DEP: FR5
 
+
 ## Finder App Features - Optional
 **ID: FR7** <br/>
 TITLE: Dashboard<br/>
