@@ -17,7 +17,6 @@ TITLE: User registration <br/>
 DESC: Given that a user has downloaded the mobile application, then the user should be able to register through the mobile application. The user must provide their name, password and Fresno State e-mail address. <br/>
 DEP: FR1
 
-
 **ID: FR4** <br/>
 TITLE: User log-in <br/>
 DESC: Given that a user has registered, then the user should be able to log in to the mobile application. The log-in information will be stored on the phone and in the future the user should be logged in automatically. <br/>
@@ -39,8 +38,12 @@ DESC: The user must be able to communicate with people found using the Finder fu
 DEP: FR6
 
 ## Finder App Features - Optional
-**ID: FR7** <br/>
+**ID: FR9** <br/>
 TITLE: Dashboard<br/>
 DESC: Given that a user has setup his/her profile, then the user will be able to see his resent activity, groups and events on this page. <br/>
 DEP:
 
+**ID: FR10** <br/>
+TITLE: Push Notifications<br/>
+DESC: The user should get notifications on their mobile devices whenever something of importance happens in the app. The user will be notified about new chats, group events and matches on the Finder functionality(FR6) <br/>
+DEP:FR6, FR7
