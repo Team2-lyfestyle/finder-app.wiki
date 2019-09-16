@@ -33,6 +33,10 @@ TITLE: Finder functionality<br/>
 DESC: Given that a user has setup his/her profile, then the user will be able to use this function to find people with the same interests (this will be using the "tags"). <br/>
 DEP: FR5
 
+**ID: FR7** <br/>
+TITLE: Chat
+DESC: The user must be able to communicate with people found using the Finder functionality (FR6). Users will be able to send texts, images and possibly files. These texts will be stored locally.<br/>
+DEP: FR6
 
 ## Finder App Features - Optional
 **ID: FR7** <br/>
