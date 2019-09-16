@@ -35,7 +35,7 @@ DEP: FR5
 
 **ID: FR7** <br/>
 TITLE: Chat
-DESC: The user must be able to communicate with people found using the Finder functionality (FR6). Users will be able to send texts, images and possibly files. These texts will be stored locally.<br/>
+DESC: The user must be able to communicate with people found using the Finder functionality (FR6). Users will be able to send texts, images and possibly files. The user will also be able to from the chat window, view the other user profile and delete unwanted chats. These texts will be stored locally.<br/>
 DEP: FR6
 
 ## Finder App Features - Optional
