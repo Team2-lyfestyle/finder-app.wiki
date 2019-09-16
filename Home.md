@@ -23,3 +23,8 @@ TITLE: User log-in <br/>
 DESC: Given that a user has registered, then the user should be able to log in to the mobile application. The log-in information will be stored on the phone and in the future the user should be logged in automatically. <br/>
 DEP: FR1, FR3
 
+**ID: FR5** <br/>
+TITLE: Profile setup <br/>
+DESC: Given that a user has registered, then the user will have to setup his/her profile. This includes a Picture, a description and some "tags" that the user is interested in. <br/>
+DEP: FR3
+
