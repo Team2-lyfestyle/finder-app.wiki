@@ -40,27 +40,17 @@ DESC: The user must be able to communicate with people found using the Finder fu
 DEP: FR6
 
 **ID: FR8** <br/>
-TITLE: Event Tab
+TITLE: Event Tab <br/>
 DESC: Shows events created by groups and general events being held in the Fresno area. A calendar view will display the days the events are occurring.<br/>
 DEP: FR6
 
 **ID: FR9** <br/>
-TITLE: Friend List
+TITLE: Friend List <br/>
 DESC: A list of friends that the user follow. The list will contain the user's best friend and user he or she blocks. <br/>
 DEP: FR6
 
 **ID: FR10** <br/>
-TITLE: Chat
-DESC: A chat page that keeps track of all conversations. User can view the profile of whoever he/she is chatting with. User can choose to delete any conversation and notifications for any unread messages. <br/>
-DEP: FR6
-
-**ID: FR11** <br/>
-TITLE: Chat
-DESC: A chat page that keeps track of all conversations. User can view the profile of whoever he/she is chatting with. User can choose to delete any conversation and notifications for any unread messages. <br/>
-DEP: FR6
-
-**ID: FR12** <br/>
-TITLE: Report User/Group
+TITLE: Report User/Group <br/>
 DESC: If a user feels like another user or group are being inappropriate, He or she has the right to report that student or group. The student/group who misbehave might have their suspended <br/>
 DEP: FR6
 
