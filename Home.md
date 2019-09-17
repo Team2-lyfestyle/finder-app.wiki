@@ -40,27 +40,29 @@ DESC: The user must be able to communicate with people found using the Finder fu
 DEP: FR6
 
 **ID: FR8** <br/>
-TITLE: Event Tab <br/>
-DESC: Shows events created by groups and general events being held in the Fresno area. A calendar view will display the days the events are occurring.<br/>
-DEP: FR6
-
-**ID: FR9** <br/>
 TITLE: Friend List <br/>
 DESC: A list of friends that the user follow. The list will contain the user's best friend and user he or she blocks. <br/>
 DEP: FR6
 
-**ID: FR10** <br/>
-TITLE: Report User/Group <br/>
-DESC: If a user feels like another user or group are being inappropriate, He or she has the right to report that student or group. The student/group who misbehave might have their suspended <br/>
-DEP: FR6
+
 
 ## Finder App Features - Optional
-**ID: FR14** <br/>
+**ID: FR9** <br/>
 TITLE: Dashboard<br/>
 DESC: Given that a user has set up his/her profile, then the user will be able to see his recent activity, groups, and events on this page. <br/>
 DEP: FR6
 
-**ID: FR15** <br/>
+**ID: FR10** <br/>
 TITLE: Push Notifications<br/>
 DESC: The user should get notifications on their mobile devices whenever something of importance happens in the app. The user will be notified about new chats, group events, and matches on the Finder functionality(FR6) <br/>
 DEP: FR6, FR7
+
+**ID: FR11** <br/>
+TITLE: Report User/Group <br/>
+DESC: If a user feels like another user or group are being inappropriate, He or she has the right to report that student or group. The student/group who misbehave might have their suspended <br/>
+DEP: FR6
+
+**ID: FR12** <br/>
+TITLE: Event Tab <br/>
+DESC: Shows events created by groups and general events being held in the Fresno area. A calendar view will display the days the events are occurring.<br/>
+DEP: FR6
