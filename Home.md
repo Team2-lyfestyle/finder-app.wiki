@@ -1,6 +1,6 @@
 # FINDER APP
 The general purpose of this mobile application is to connect the user to other students at Fresno State who have similar interests as them in order to potentially make friends. This app will be exclusive to Fresno State students. <br/>
-The app will use a tag system to represent the users interests and will match people according to those.<br/>
+The app will use a tag system to represent the users' interests and will match people according to those.<br/>
 The app will require internet access but won't use GPS locations since it is specific to Fresno State.
 
 ## Finder App Features - Required
@@ -16,12 +16,12 @@ DEP: FR1
 
 **ID: FR3** <br/>
 TITLE: User registration <br/>
-DESC: Given that a user has downloaded the mobile application, then the user should be able to register through the mobile application. The user must provide their name, password and Fresno State e-mail address. <br/>
+DESC: Given that a user has downloaded the mobile application, then the user should be able to register through the mobile application. The user must provide their name, password, and Fresno State e-mail address. <br/>
 DEP: FR1
 
 **ID: FR4** <br/>
 TITLE: User log-in <br/>
-DESC: Given that a user has registered, then the user should be able to log in to the mobile application. The log-in information will be stored on the phone and in the future the user should be logged in automatically. <br/>
+DESC: Given that a user has registered, then the user should be able to log in to the mobile application. The log-in information will be stored on the phone and in the future, the user should be logged in automatically. <br/>
 DEP: FR1, FR3
 
 **ID: FR5** <br/>
@@ -39,13 +39,38 @@ TITLE: Chat
 DESC: The user must be able to communicate with people found using the Finder functionality (FR6). Users will be able to send texts, images and possibly files. The user will also be able to from the chat window, view the other user profile and delete unwanted chats. These texts will be stored locally.<br/>
 DEP: FR6
 
-## Finder App Features - Optional
+**ID: FR8** <br/>
+TITLE: Event Tab
+DESC: Shows events created by groups and general events being held in the Fresno area. A calendar view will display the days the events are occurring.<br/>
+DEP: FR6
+
 **ID: FR9** <br/>
-TITLE: Dashboard<br/>
-DESC: Given that a user has setup his/her profile, then the user will be able to see his resent activity, groups and events on this page. <br/>
-DEP:
+TITLE: Friend List
+DESC: A list of friends that the user follow. The list will contain the user's best friend and user he or she blocks. <br/>
+DEP: FR6
 
 **ID: FR10** <br/>
+TITLE: Chat
+DESC: A chat page that keeps track of all conversations. User can view the profile of whoever he/she is chatting with. User can choose to delete any conversation and notifications for any unread messages. <br/>
+DEP: FR6
+
+**ID: FR11** <br/>
+TITLE: Chat
+DESC: A chat page that keeps track of all conversations. User can view the profile of whoever he/she is chatting with. User can choose to delete any conversation and notifications for any unread messages. <br/>
+DEP: FR6
+
+**ID: FR12** <br/>
+TITLE: Report User/Group
+DESC: If a user feels like another user or group are being inappropriate, He or she has the right to report that student or group. The student/group who misbehave might have their suspended <br/>
+DEP: FR6
+
+## Finder App Features - Optional
+**ID: FR14** <br/>
+TITLE: Dashboard<br/>
+DESC: Given that a user has set up his/her profile, then the user will be able to see his recent activity, groups, and events on this page. <br/>
+DEP: FR6
+
+**ID: FR15** <br/>
 TITLE: Push Notifications<br/>
-DESC: The user should get notifications on their mobile devices whenever something of importance happens in the app. The user will be notified about new chats, group events and matches on the Finder functionality(FR6) <br/>
-DEP:FR6, FR7
+DESC: The user should get notifications on their mobile devices whenever something of importance happens in the app. The user will be notified about new chats, group events, and matches on the Finder functionality(FR6) <br/>
+DEP: FR6, FR7
