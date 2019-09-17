@@ -66,3 +66,13 @@ DEP: FR6
 TITLE: Event Tab <br/>
 DESC: Shows events created by groups and general events being held in the Fresno area. A calendar view will display the days the events are occurring.<br/>
 DEP: FR6
+
+**ID: FR13** <br/>
+TITLE: Groups <br/>
+DESC: Groups are communities where users of similar interests can join, meet, and chat. Each group will have its own page where members can create posts and leave comments. There are two types of groups: default groups and user-created groups. Default groups are groups automatically created for each interest tag. Users will be added to their respective default groups based off their interests. User-created groups are controlled by group leaders and can be public or invite-only. <br/>
+DEP: FR6, FR7
+
+**ID: FR14** <br/>
+TITLE: Privacy and Security <br/>
+DESC: User information will be protected from software aberrations and malicious users. All user input will be completely sanitized and any user posts violating the privacy of another user will result in a permanent ban of the offender. <br/>
+DEP: FR4, FR7
