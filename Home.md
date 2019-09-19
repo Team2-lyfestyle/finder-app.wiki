@@ -1,4 +1,4 @@
-![](https://trello-attachments.s3.amazonaws.com/5d6eea29aa4ee411138a10a6/5d815fc477d253549cf49638/d3cb09e1f45e9d038da6d3aac0fd01c5/Finder_AppD_(1).pdf)# FINDER APP
+# FINDER APP
 The general purpose of this mobile application is to connect the user to other students at Fresno State who have similar interests as them in order to potentially make friends. This app will be exclusive to Fresno State students with the potential to expand to other schools. <br/>
 The app will use a tag system to represent the users' interests and will match people according to those.<br/>
 The app will require internet access but won't use GPS locations since it is specific to Fresno State.
@@ -75,3 +75,5 @@ DEP: FR6, FR7
 TITLE: Privacy and Security <br/>
 DESC: User information will be protected from software aberrations and malicious users. All user input will be completely sanitized and any user posts violating the privacy of another user will result in a permanent ban of the offender. <br/>
 DEP: FR4, FR7
+
+![](https://trello-attachments.s3.amazonaws.com/5d6eea29aa4ee411138a10a6/5d815fc477d253549cf49638/d3cb09e1f45e9d038da6d3aac0fd01c5/Finder_AppD_(1).pdf)
