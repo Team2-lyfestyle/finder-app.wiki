@@ -30,12 +30,12 @@ DESC: Given that a user has registered, then the user will have to setup his/her
 DEP: FR3
 
 **ID: FR6** <br/>
-TITLE: Finder functionality<br/>
+TITLE: Finder functionality <br/>
 DESC: Given that a user has setup his/her profile, then the user will be able to use this function to find people with the same interests (this will be using the "tags"). The user will also be able to filter by preferable tags. <br/>
 DEP: FR5
 
 **ID: FR7** <br/>
-TITLE: Chat
+TITLE: Chat <br/>
 DESC: The user must be able to communicate with people found using the Finder functionality (FR6). Users will be able to send texts, images and possibly files. The user will also be able to from the chat window, view the other user profile and delete unwanted chats. These texts will be stored locally.<br/>
 DEP: FR6
 
