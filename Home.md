@@ -1,5 +1,5 @@
 # FINDER APP
-The general purpose of this mobile application is to connect the user to other students at Fresno State who have similar interests as them in order to potentially make friends. This app will be exclusive to Fresno State students. <br/>
+The general purpose of this mobile application is to connect the user to other students at Fresno State who have similar interests as them in order to potentially make friends. This app will be exclusive to Fresno State students with the potential to expand to other schools. <br/>
 The app will use a tag system to represent the users' interests and will match people according to those.<br/>
 The app will require internet access but won't use GPS locations since it is specific to Fresno State.
 
@@ -21,7 +21,7 @@ DEP: FR1
 
 **ID: FR4** <br/>
 TITLE: User log-in <br/>
-DESC: Given that a user has registered, then the user should be able to log in to the mobile application. The log-in information will be stored on the phone and in the future, the user should be logged in automatically. <br/>
+DESC: Given that a user has registered, then the user should be able to log in to the mobile application. A base64 encoded token will be stored in the users phone so that the user is logged in automatically in the future. <br/>
 DEP: FR1, FR3
 
 **ID: FR5** <br/>
@@ -31,7 +31,7 @@ DEP: FR3
 
 **ID: FR6** <br/>
 TITLE: Finder functionality<br/>
-DESC: Given that a user has setup his/her profile, then the user will be able to use this function to find people with the same interests (this will be using the "tags"). <br/>
+DESC: Given that a user has setup his/her profile, then the user will be able to use this function to find people with the same interests (this will be using the "tags"). The user will also be able to filter by preferable tags. <br/>
 DEP: FR5
 
 **ID: FR7** <br/>
@@ -41,16 +41,15 @@ DEP: FR6
 
 **ID: FR8** <br/>
 TITLE: Friend List <br/>
-DESC: A list of friends that the user follow. The list will contain the user's best friend and user he or she blocks. <br/>
+DESC: A list of users the user decided to add as friends. In this list, the user will be able to, select users to mark as Best Friend, receiving more notifications related to that person, and block/remove friends from the list, in case the user does not want to see notifications and posts from that person anymore.<br/>
 DEP: FR6
-
 
 
 ## Finder App Features - Optional
 **ID: FR9** <br/>
 TITLE: Dashboard<br/>
-DESC: Given that a user has set up his/her profile, then the user will be able to see his recent activity, groups, and events on this page. <br/>
-DEP: FR6
+DESC: Given that a user has set up his/her profile, then the user will be able to see recent activity in this page. This includes, new chats, group events and new friend matches.<br/>
+DEP: FR6, FR7, FR8
 
 **ID: FR10** <br/>
 TITLE: Push Notifications<br/>
@@ -64,8 +63,8 @@ DEP: FR6
 
 **ID: FR12** <br/>
 TITLE: Event Tab <br/>
-DESC: Shows events created by groups and general events being held in the Fresno area. A calendar view will display the days the events are occurring.<br/>
-DEP: FR6
+DESC: Shows events created by groups and general events being held in the Fresno area. A calendar view will display the days the events are occurring. The user will also be notified of events.<br/>
+DEP: FR6, FR10, FR13
 
 **ID: FR13** <br/>
 TITLE: Groups <br/>
