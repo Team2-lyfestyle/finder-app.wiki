@@ -1,5 +1,5 @@
 ## Tools/Technologies        (NOTE: Row 11, 12, 23)
-- React Native
+- React Native: application that will be used to write the front end code
 - Expo: mobile app that will give a preview of the application developed in React Native
 
 ## Programming Language
