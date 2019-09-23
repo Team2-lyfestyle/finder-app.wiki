@@ -1,4 +1,12 @@
-## Finder App Features - Required
+## Tools/Technologies        (NOTE: Row 11, 12, 23)
+- React Native
+- Expo: mobile app that will give a preview of the application developed in React Native
+
+## Programming Language
+- HTML/CSS
+- Javascript
+
+## Fundamental Features
 **ID: FR1** <br/>
 TITLE: Download mobile application <br/>
 DESC: A user should be able to download the mobile application through an app store and should be free to download. <br/>
