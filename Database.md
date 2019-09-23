@@ -1,4 +1,8 @@
 # Firebase
-Firebase will be used for the database.
+Firebase will the the tool used for the database. Inside Firebase, we will be using Cloud Firestore.
+
+## Data
+Firebase uses NoSQL so the data will be stored in JSON format. 
+The data that will be stored is still TBD.
 
 (NOTE: Row 24 peer review sheet)
