@@ -25,12 +25,12 @@ DESC: Given that a user has registered, then the user will have to setup his/her
 TITLE: Finder functionality <br/>
 DESC: Given that a user has setup his/her profile, then the user will be able to use this function to find people with the same interests (this will be using the "tags"). The user will also be able to filter by preferable tags. <br/>
 
-**ID: FR5** <br/>                  (NOTE: Row 10)
-TITLE: Privacy and Security <br/>
+**ID: FR5** <br/>               
+TITLE: Privacy and Security   (NOTE: Row 10 - made a higher priority)<br/>
 DESC: User information will be protected from software aberrations and malicious users. All user input will be completely sanitized and any user posts violating the privacy of another user will result in a permanent ban of the offender. <br/>
 
-**ID: FR6** <br/>                  (NOTE: Row 10, 17)
-TITLE: Report User/Group <br/>
+**ID: FR6** <br/>                  
+TITLE: Report User/Group   (NOTE: Row 10, 17)<br/>
 DESC: If a user feels like another user or group are being inappropriate, He or she has the right to report that student or group. The student/group who misbehave might have their suspended <br/>
 
 **ID: FR7** <br/>
