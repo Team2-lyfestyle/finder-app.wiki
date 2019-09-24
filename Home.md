@@ -1,4 +1,4 @@
-![](https://ibb.co/5Gvn1YG)
+![](https://imgbb.com/)
 
 # Finder App
 ### Overview
