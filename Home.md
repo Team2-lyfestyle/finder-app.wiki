@@ -5,12 +5,10 @@ The general purpose of this mobile application is to connect the user - a studen
 
 _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
 
-
 ## Table of Content
 1. BackEnd
  * Description
  * Tools/Technologies:
- 
  -Express and Firebase Hosting and Functions
  * Programming Languages: 
 
