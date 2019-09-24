@@ -41,4 +41,5 @@ _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
     -Event Tab
     -Dashboard
     -Push Notifications
+    -Rating Friends
 
