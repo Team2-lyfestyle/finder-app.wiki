@@ -14,9 +14,9 @@ _**1. BackEnd**_
  * Programming Languages:<br/> 
     -Node.js <br/>
  * Fundamental Features:<br/>
-    -Authentication
-    -Authorization
-    -Validation
+    -Authentication<br/>
+    -Authorization<br/>
+    -Validation<br/>
     -Endpoints <br/>
 
 _**2. Database**_
