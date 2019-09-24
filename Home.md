@@ -30,18 +30,18 @@ _**3. FrontEnd**_
  * Programming Languages:<br/> 
     -Node.js <br/>
  * Fundamental Features:<br/>
-    -User Registration
-    -User Log-In
-    -Profile SetUp
-    -Finder Functionality
-    -Privacy and Security 
-    -Report User/Group
-    -Chat
+    -User Registration<br/>
+    -User Log-In<br/>
+    -Profile SetUp<br/>
+    -Finder Functionality<br/>
+    -Privacy and Security <br/>
+    -Report User/Group<br/>
+    -Chat<br/>
     -Friend List <br/>
 * Additional Features: <br/>
-    -Groups
-    -Event Tab
-    -Dashboard
-    -Push Notifications
-    -Rating Friends
+    -Groups<br/>
+    -Event Tab<br/>
+    -Dashboard<br/>
+    -Push Notifications<br/>
+    -Rating Friends<br/>
 
