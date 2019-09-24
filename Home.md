@@ -1,5 +1,4 @@
-![](https://imgbb.com/)
-
+![WireFrame](https://cdn1.imggmi.com/uploads/2019/9/25/5a186714dbfe50f2c2d51b8365a62c65-full.png)
 # Finder App
 ### Overview
 The general purpose of this mobile application is to connect the user - a student at Fresno State - to other students at Fresno State who share similar interests as a way to make potential friends. The app will use a tag system to represent the users' interests and will be used to suggest matches. Internet access will be required but will not need to use GPS location as this app will be exclusive to Fresno State students. There is the potential to expand to other schools in the future. <br/>
