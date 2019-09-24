@@ -1,13 +1,13 @@
 ## Tools/Technologies        (NOTE: Row 11, 12, 23)
-- React Native: application that will be used to write the front end code
-- Expo: mobile app that will give a preview of the application developed in React Native
+- React Native: an application that will be used to write the front end code
+- Expo: a mobile app that will give a preview of the application developed in React Native
 
 ## Programming Language
 - HTML/CSS
 - Javascript
 
 ## Fundamental Features
-_**(NOTE: Row 3 - Removed the requirement of downloading app in fundamental features section; not necessarily a feature though needed)**_
+_**(NOTE: Row 3 - Removed the requirement of downloading the app in fundamental features section; not necessarily a feature though needed)**_
 
 **ID: FR1** <br/>
 TITLE: User registration <br/>
@@ -15,7 +15,7 @@ DESC: Given that a user has downloaded the mobile application, then the user sho
 
 **ID: FR2** <br/>
 TITLE: User log-in <br/>
-DESC: Given that a user has registered, then the user should be able to log in to the mobile application. A base64 encoded token will be stored in the users phone so that the user is logged in automatically in the future. <br/>
+DESC: Given that a user has registered, then the user should be able to log in to the mobile application. A base64 encoded token will be stored in the users' phone so that the user is logged in automatically in the future. <br/>
 
 **ID: FR3** <br/>
 TITLE: Profile setup <br/>
@@ -45,7 +45,7 @@ DESC: A list of users the user decided to add as friends. In this list, the user
 ## Additional Features
 **ID: FR9** <br/>
 TITLE: Groups <br/>
-DESC: Groups are communities where users of similar interests can join, meet, and chat. Each group will have its own page where members can create posts and leave comments. There are two types of groups: default groups and user-created groups. Default groups are groups automatically created for each interest tag. Users will be added to their respective default groups based off their interests. User-created groups are controlled by group leaders and can be public or invite-only. <br/>
+DESC: Groups are communities where users of similar interests can join, meet, and chat. Each group will have its own page where members can create posts and leave comments. There are two types of groups: default groups and user-created groups. Default groups are groups automatically created for each interest tag. Users will be added to their respective default groups based on their interests. User-created groups are controlled by group leaders and can be public or invite-only. <br/>
 
 **ID: FR10** <br/>
 TITLE: Event Tab <br/>
@@ -53,8 +53,12 @@ DESC: Shows events created by groups and general events being held in the Fresno
 
 **ID: FR11** <br/>
 TITLE: Dashboard<br/>
-DESC: Given that a user has set up his/her profile, then the user will be able to see recent activity in this page. This includes, new chats, group events and new friend matches.<br/>
+DESC: Given that a user has set up his/her profile, then the user will be able to see recent activity in this page. This includes new chats, group events and new friend matches.<br/>
 
 **ID: FR12** <br/>
 TITLE: Push Notifications<br/>
 DESC: The user should get notifications on their mobile devices whenever something of importance happens in the app. The user will be notified about new chats, group events, and matches on the Finder functionality(FR6) <br/>
+
+**ID: FR13** <br/>
+TITLE: Rating Friends<br/>
+DESC: The user can rate their experience with the person or group they meet and give them a rating of 1 to 10. The rating will be based on how many time the person is late or on time. (FR7) <br/>
