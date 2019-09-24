@@ -11,7 +11,7 @@ _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
  * Tools/Technologies:<br/>
     -Express and Firebase Hosting and Functions
  * Programming Languages:<br/> 
- -Node.js
+    -Node.js
  * Fundamental Features
 2. Database
 * Firebase
