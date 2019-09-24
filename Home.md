@@ -9,12 +9,36 @@ _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
 1. BackEnd
  * Description
  * Tools/Technologies:<br/>
-    -Express and Firebase Hosting and Functions
+    -Express
+    -Firebase Hosting and Functions <br/>
  * Programming Languages:<br/> 
-    -Node.js
- * Fundamental Features
+    -Node.js <br/>
+ * Fundamental Features:<br/>
+    -Authentication
+    -Authorization
+    -Validation
+    -Endpoints <br/>
 2. Database
 * Firebase
-* Data
-3. FrontEnd 
+* Data <br/>
+3. FrontEnd
+ * Tools/Technologies:<br/>
+    -HTML/CSS
+    -Javascript <br/>
+ * Programming Languages:<br/> 
+    -Node.js <br/>
+ * Fundamental Features:<br/>
+    -User Registration
+    -User Log-In
+    -Profile SetUp
+    -Finder Functionality
+    -Privacy and Security 
+    -Report User/Group
+    -Chat
+    -Friend List <br/>
+* Additional Features: <br/>
+    -Groups
+    -Event Tab
+    -Dashboard
+    -Push Notifications
 
