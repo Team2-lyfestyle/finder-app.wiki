@@ -6,7 +6,7 @@ The general purpose of this mobile application is to connect the user - a studen
 _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
 
 ## Table of Content
-1. BackEnd 
+_**1. BackEnd**_ 
 * Description
  * Tools/Technologies:<br/>
     -Express
@@ -18,10 +18,10 @@ _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
     -Authorization
     -Validation
     -Endpoints <br/>
-2. Database
+_**2. Database**_
 * Firebase
 * Data <br/>
-3. FrontEnd
+_**3. FrontEnd**_
  * Tools/Technologies:<br/>
     -HTML/CSS
     -Javascript <br/>
