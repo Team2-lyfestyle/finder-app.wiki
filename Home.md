@@ -9,7 +9,7 @@ _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
 _**1. BackEnd**_ 
 * Description
  * Tools/Technologies:<br/>
-    -Express
+    -Express<br/>
     -Firebase Hosting and Functions <br/>
  * Programming Languages:<br/> 
     -Node.js <br/>
@@ -25,7 +25,7 @@ _**2. Database**_
 
 _**3. FrontEnd**_
  * Tools/Technologies:<br/>
-    -HTML/CSS
+    -HTML/CSS<br/>
     -Javascript <br/>
  * Programming Languages:<br/> 
     -Node.js <br/>
