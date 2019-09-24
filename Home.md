@@ -12,4 +12,8 @@ _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
  * Tools/Technologies
  * Programming Languages
  * Fundamental Features
+2. Database
+* Firebase
+  -Data
+3. FrontEnd 
 
