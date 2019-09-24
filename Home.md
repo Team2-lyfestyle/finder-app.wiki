@@ -28,8 +28,6 @@ _**3. FrontEnd**_
  * Tools/Technologies:<br/>
     -HTML/CSS<br/>
     -Javascript <br/>
- * Programming Languages:<br/> 
-    -Node.js <br/>
  * Fundamental Features:<br/>
     -User Registration<br/>
     -User Log-In<br/>
