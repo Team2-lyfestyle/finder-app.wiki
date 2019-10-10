@@ -4,11 +4,11 @@ The general purpose of this mobile application is to connect the user - a studen
 ## Wireframe of the Finder App
 <a href="https://ibb.co/sW2DVrD"><img src="https://i.ibb.co/HhVMHQM/Wireframe-1.png" alt="Wireframe-1" border="0"></a> <br/>
 
-## Use Case Diagram of the Finder App
+## UML Use Case Diagram of the Finder App
 <a href="https://ibb.co/s5t6rLX"><img src="https://i.ibb.co/WDsP1SR/UML-Use-Case-Diagram-1.png" alt="UML-Use-Case-Diagram-1" border="0"></a>
 <br/>
 
-## Use Class Diagram of the Finder App
+## UML Class Diagram of the Finder App
 <a href="https://ibb.co/dmyzbZf"><img src="https://i.ibb.co/bbn8Ht6/UML-Class-Diagram-for-Csci150-Project.png" alt="UML-Class-Diagram-for-Csci150-Project" border="0"></a>
 <br/>
 _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
