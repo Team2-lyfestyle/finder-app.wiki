@@ -5,7 +5,7 @@ The general purpose of this mobile application is to connect the user - a studen
 <a href="https://ibb.co/sW2DVrD"><img src="https://i.ibb.co/HhVMHQM/Wireframe-1.png" alt="Wireframe-1" border="0"></a> <br/>
 
 ## Use Case Diagram of the Finder App
-<a href="https://ibb.co/s5t6rLX"></a> <br/>
+![](https://ibb.co/s5t6rLX)
 _**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
 
 ## Table of Content
