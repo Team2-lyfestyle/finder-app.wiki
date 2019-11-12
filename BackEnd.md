@@ -1,7 +1,6 @@
-(NOTE: Row 23 of review sheet)
 ## Descrition
 The backend part of this application will be a REST API that will communicate with the Database. The API will handle authentication, authorization, validation, and queries to the DB.
-## Tools/Technologies (NOTE: Row 11, 12 of review sheet)
+## Tools/Technologies 
 * Express
 * Firebase Hosting and Funtions
 
