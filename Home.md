@@ -11,7 +11,6 @@ The general purpose of this mobile application is to connect the user - a studen
 ## UML Class Diagram of the Finder App
 <a href="https://ibb.co/dmyzbZf"><img src="https://i.ibb.co/bbn8Ht6/UML-Class-Diagram-for-Csci150-Project.png" alt="UML-Class-Diagram-for-Csci150-Project" border="0"></a>
 <br/>
-_**(NOTE: Row 7 - Additional pages for a table of contents like structure)**_
 
 ## Table of Content
 _**1. BackEnd**_ 
