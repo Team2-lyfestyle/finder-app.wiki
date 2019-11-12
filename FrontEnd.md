@@ -1,4 +1,4 @@
-## Tools/Technologies        (NOTE: Row 11, 12, 23)
+## Tools/Technologies        
 - React Native: an application that will be used to write the front end code
 - Expo: a mobile app that will give a preview of the application developed in React Native
 
@@ -7,8 +7,6 @@
 - Javascript
 
 ## Fundamental Features
-_**(NOTE: Row 3 - Removed the requirement of downloading the app in fundamental features section; not necessarily a feature though needed)**_
-
 **ID: FR1** <br/>
 TITLE: User registration <br/>
 DESC: Given that a user has downloaded the mobile application, then the user should be able to register through the mobile application. The user must provide their name, password, and Fresno State e-mail address. <br/>
@@ -30,12 +28,12 @@ DESC: Given that a user has setup his/her profile, then the user will be able to
 DEP: FR3
 
 **ID: FR5** <br/> 
-TITLE: Privacy and Security _**(NOTE: Row 10 - made a higher priority)**_<br/>
+TITLE: Privacy and Security <br/>
 DESC: User information will be protected from software aberrations and malicious users. All user input will be completely sanitized and any user posts violating the privacy of another user will result in a permanent ban of the offender. <br/>
 DEP: FR2, FR7
 
 **ID: FR6** <br/> 
-TITLE: Report User/Group _**(NOTE: Row 10, 17)**_<br/>
+TITLE: Report User/Group <br/>
 DESC: If a user feels like another user or group are being inappropriate, He or she has the right to report that student or group. The student/group who misbehave might have their suspended <br/>
 DEP: FR4
 
