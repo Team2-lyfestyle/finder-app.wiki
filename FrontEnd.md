@@ -9,7 +9,7 @@
 ## Fundamental Features
 **ID: FR1** <br/>
 TITLE: User registration <br/>
-DESC: Given that a user has downloaded the mobile application, then the user should be able to register through the mobile application. The user must provide their name, password, and Fresno State e-mail address. <br/>
+DESC: Given that a user has downloaded the mobile application, then the user should be able to register through the mobile application. The user must create a username and password and enter their date of birth. The use must also have a Fresno State e-mail address to use the finder-app. <br/>
 DEP: NONE
 
 **ID: FR2** <br/>
