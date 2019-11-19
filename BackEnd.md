@@ -27,14 +27,17 @@ DESC: The API will have endpoints for a variety of different queries. Mainly, th
 **ID: NFR1** <br/>
 TITLE: Performance <br/>
 DESC: Good Response Time and Throughput to handle multiple users inputs at once.  <br/>
+DEP: NFR4 & NFR5
 
 **ID: NFR2** <br/>
 TITLE: Security <br/>
 DESC: User information is protected from malicious users or software.  <br/>
+DEP: NFR4
 
 **ID: NFR3** <br/>
 TITLE: Manageability <br/>
 DESC: With FireBase the software system can be monitored and maintained efficiently and easily to keep the system performing, secure, and running smoothly.  <br/>
+DEP: NFR4
 
 **ID: NFR4** <br/>
 TITLE: Serviceability <br/>
