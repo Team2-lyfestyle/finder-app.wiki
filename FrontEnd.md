@@ -47,6 +47,11 @@ TITLE: Friend List <br/>
 DESC: A list of users the user decided to add as friends. In this list, the user will be able to, select users to mark as Best Friend, receiving more notifications related to that person, and block/remove friends from the list, in case the user does not want to see notifications and posts from that person anymore.<br/>
 DEP: FR4
 
+**ID: FR13** <br/>
+TITLE: Rating Friends<br/>
+DESC: The user can rate their experience with the person or group they meet and give them a rating of 1 to 10. The rating will be based on how many times the person is late or on time. (FR7) <br/>
+DEP: FR8, FR9
+
 
 ## Additional Features
 **ID: FR9** <br/>
@@ -54,10 +59,15 @@ TITLE: Groups <br/>
 DESC: Groups are communities where users of similar interests can join, meet, and chat. Each group will have its own page where members can create posts and leave comments. There are two types of groups: default groups and user-created groups. Default groups are groups automatically created for each interest tag. Users will be added to their respective default groups based on their interests. User-created groups are controlled by group leaders and can be public or invite-only. <br/>
 DEP:FR4, FR7
 
-**ID: FR10** <br/>
-TITLE: Event Tab <br/>
-DESC: Shows events created by groups and general events being held in the Fresno area. A calendar view will display the days the events are occurring. The user will also be notified of events.<br/>
-DEP: FR4, FR9
+**ID: NFR1** <br/>
+TITLE: Availability <br/>
+DESC: Mobile application is only available to Fresno State Students.<br/>
+DEP:FR1
+
+**ID: NFR2** <br/>
+TITLE: Usability <br/>
+DESC: Easily to learn for any Fresno State Students. If Fresno State students has use social media before or sign up online they can easily pickup how to use our mobile app. <br/>
+
 
 **ID: FR11** <br/>
 TITLE: Dashboard<br/>
@@ -73,3 +83,4 @@ DEP: FR4, FR7
 TITLE: Rating Friends<br/>
 DESC: The user can rate their experience with the person or group they meet and give them a rating of 1 to 10. The rating will be based on how many times the person is late or on time. (FR7) <br/>
 DEP: FR8, FR9
+
