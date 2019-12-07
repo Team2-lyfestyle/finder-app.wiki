@@ -20,7 +20,7 @@ DEP: FR1
 **ID: FR3** <br/>
 TITLE: Profile setup <br/>
 DESC: Given that a user has registered, then the user will have to setup his/her profile. This includes a Picture, a description and some "tags" that the user is interested in. <br/>
-DEP: FR1
+DEP: FR1 & FR2
 
 **ID: FR4** <br/>
 TITLE: Finder functionality <br/>
@@ -45,7 +45,7 @@ DEP: FR4
 **ID: FR8** <br/>
 TITLE: Friend List <br/>
 DESC: A list of users the user decided to add as friends. In this list, the user will be able to, select users to mark as Best Friend, receiving more notifications related to that person, and block/remove friends from the list, in case the user does not want to see notifications and posts from that person anymore.<br/>
-DEP: FR4
+DEP: FR3 & FR4
 
 **ID: FR13** <br/>
 TITLE: Rating Friends<br/>
@@ -60,6 +60,7 @@ DEP:FR1
 **ID: NFR2** <br/>
 TITLE: Usability <br/>
 DESC: Easily to learn for any Fresno State Students. If Fresno State students has use social media before or sign up online they can easily pickup how to use our mobile app. <br/>
+DEP: NONE
 
 
 ## Additional Features
