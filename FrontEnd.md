@@ -52,16 +52,6 @@ TITLE: Rating Friends<br/>
 DESC: The user can rate their experience with the person or group they meet and give them a rating of 1 to 10. The rating will be based on how many times the person is late or on time. (FR7) <br/>
 DEP: FR8, FR9
 
-**ID: NFR1** <br/>
-TITLE: Availability <br/>
-DESC: Mobile application is only available to Fresno State Students.<br/>
-DEP:FR1
-
-**ID: NFR2** <br/>
-TITLE: Usability <br/>
-DESC: Easily to learn for any Fresno State Students. If Fresno State students has use social media before or sign up online they can easily pickup how to use our mobile app. <br/>
-DEP: NONE
-
 
 ## Additional Features
 **ID: FR9** <br/>
