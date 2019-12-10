@@ -10,6 +10,7 @@ The general purpose of this mobile application is to connect the user - a studen
 
 ## UML Use Case Diagram of the Finder App
 <a href="https://ibb.co/s5t6rLX"><img src="https://i.ibb.co/WDsP1SR/UML-Use-Case-Diagram-1.png" alt="UML-Use-Case-Diagram-1" border="0"></a>
+<a href="https://ibb.co/QF3w52h"><img src="https://i.ibb.co/QF3w52h/v2-Finder-Use-Case-Diagram.png" alt="v2-Finder-Use-Case-Diagram" border="0"></a>
 <br/>
 
 ## UML Class Diagram of the Finder App
