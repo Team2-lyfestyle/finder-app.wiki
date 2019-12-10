@@ -47,12 +47,6 @@ TITLE: Friend List <br/>
 DESC: A list of users the user decided to add as friends. In this list, the user will be able to, select users to mark as Best Friend, receiving more notifications related to that person, and block/remove friends from the list, in case the user does not want to see notifications and posts from that person anymore.<br/>
 DEP: FR3 & FR4
 
-**ID: FR13** <br/>
-TITLE: Rating Friends<br/>
-DESC: The user can rate their experience with the person or group they meet and give them a rating of 1 to 10. The rating will be based on how many times the person is late or on time. (FR7) <br/>
-DEP: FR8, FR9
-
-
 ## Additional Features
 **ID: FR9** <br/>
 TITLE: Groups <br/>
