@@ -1,5 +1,2 @@
 Non-Functional Requirements
 
-<!--
-<a href="https://ibb.co/sW2DVrD"><img src="https://i.ibb.co/HhVMHQM/Wireframe-1.png" alt="Wireframe-1" border="0"></a> <br/> 
--->
