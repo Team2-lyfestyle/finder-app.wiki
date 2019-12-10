@@ -1,6 +1,6 @@
 **ID: NFR1** <br/>
 TITLE: Access Security <br/>
-DESC: To secure Fresno Student information (email,password,etc..) their information is stored in FireBase database. The information can only be accessed with account and password given by the original account holder.. <br/>
+DESC: To secure Fresno Student information (email,password,etc..) their information is stored in FireBase database. The information can only be accessed with account and password given by the original account holder. <br/>
 DEP: NONE
 
 **ID: NFR2** <br/>
